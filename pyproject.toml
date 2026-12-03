@@ -24,7 +24,7 @@ dev = [
     "pytest-cov>=7.1.0",
     "ruff>=0.17.6",
     # fastapi.testclient builds on httpx, only the test suite needs it
-    "httpx>=0.28.1",
+    "httpx>=0.29.0",
 ]
 
 [tool.ruff]
