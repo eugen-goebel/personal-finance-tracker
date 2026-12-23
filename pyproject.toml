@@ -5,7 +5,7 @@ description = "Personal finance tracking with a Streamlit dashboard, a FastAPI s
 requires-python = ">=3.11.5"
 dependencies = [
     "fastapi>=0.168.3",
-    "uvicorn>=0.56.0",
+    "uvicorn>=0.58.0",
     "sqlalchemy>=2.1.10",
     "streamlit>=1.68.0",
     "pandas>=3.1.2",
